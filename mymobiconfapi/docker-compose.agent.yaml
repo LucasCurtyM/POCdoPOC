@@ -1,0 +1,25 @@
+services:
+  agent:
+    build:
+      context: ./agent-poc
+      dockerfile: Dockerfile
+    container_name: mmc-agent-poc
+    stdin_open: true # Mantém a entrada padrão aberta para permitir digitação (CLI)
+    tty: true        # Habilita o modo terminal interativo
+    volumes:
+      - ./agent-poc:/usr/src/app
+      - /usr/src/app/node_modules # Evita sobrescrever as dependências instaladas no container Linux
+    environment:
+      - MYMOBICONF_API_URL=http://mmc-api-local:3000
+      - OLLAMA_URL=http://host.docker.internal:11434
+      - OLLAMA_MODEL=qwen2.5:3b
+      - EVENT_ID=${EVENT_ID}                 # Puxa do seu arquivo .env na raiz ou do terminal
+      - ORGANIZATOR_TOKEN=${ORGANIZATOR_TOKEN} # Puxa do seu arquivo .env na raiz ou do terminal
+    extra_hosts:
+      - "host.docker.internal:host-gateway" # Permite que o container acesse o Ollama no Windows
+    networks:
+      - mymobiconf-dev-network
+
+networks:
+  mymobiconf-dev-network:
+    external: true

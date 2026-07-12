@@ -1,0 +1,23 @@
+{
+  "name": "mymobiconf-agent-poc",
+  "version": "1.0.0",
+  "description": "Prova de Conceito (PoC) de Agente de IA para o myMobiConf",
+  "main": "index.ts",
+  "scripts": {
+    "build": "tsc",
+    "start:server": "node dist/mcp-server.js",
+    "start:client": "node dist/agent-client.js",
+    "dev": "ts-node src/agent-client.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.1",
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7",
+    "ollama": "^0.5.12"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}

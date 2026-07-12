@@ -1,0 +1,75 @@
+services:
+  dev-app:
+    build: .
+    restart: always
+    container_name: mmc-api-dev
+    environment:
+      NODE_ENV: ${NODE_ENV}
+      PORT: ${GUEST_PORT}
+      SSL: ${SSL}
+      SWAGGER_ENABLED: ${SWAGGER_ENABLED}
+
+      POSTGRES_HOST: ${POSTGRES_HOST}
+      POSTGRES_PORT: ${POSTGRES_PORT}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_DATA_PATH: ${POSTGRES_DATA_PATH}
+
+      CRYPTO_SHA_ALGORITHM: ${CRYPTO_SHA_ALGORITHM}
+      CRYPTO_AES_ALGORITHM: ${CRYPTO_AES_ALGORITHM}
+      CRYPTO_AES_KEY: ${CRYPTO_AES_KEY}
+      CRYPTO_AES_IV: ${CRYPTO_AES_IV}
+
+      JWT_SECRET: ${JWT_SECRET}
+      SYSTEM_UUIID: ${SYSTEM_UUIID}
+
+      NODEMAILER_EMAIL: ${NODEMAILER_EMAIL}
+      NODEMAILER_PASSWORD: ${NODEMAILER_PASSWORD}
+      NODEMAILER_PORT: ${NODEMAILER_PORT}
+      NODEMAILER_HOST: ${NODEMAILER_HOST}
+      NODEMAILER_SECURE: ${NODEMAILER_SECURE}
+      NODEMAILER_REJECT_UNAUTHORIZED: ${NODEMAILER_REJECT_UNAUTHORIZED}
+
+      IA_TOKEN: ${IA_TOKEN}
+      IA_API_ENDPOINT: ${IA_API_ENDPOINT}
+      IA_MODELO: ${IA_MODELO}
+
+      FIREBASE_PROJECT_ID: ${FIREBASE_PROJECT_ID}
+      FIREBASE_CLIENT_EMAIL: ${FIREBASE_CLIENT_EMAIL}
+      FIREBASE_PRIVATE_KEY: ${FIREBASE_PRIVATE_KEY}
+
+      AWS_S3_BUCKET: ${AWS_S3_BUCKET}
+      AWS_REGION: ${AWS_REGION}
+      AWS_ACCESS_KEY_ID: ${AWS_ACCESS_KEY_ID}
+      AWS_SECRET_ACCESS_KEY: ${AWS_SECRET_ACCESS_KEY}
+      AWS_IMAGE_FOLDER_PREFIX: ${AWS_IMAGE_FOLDER_PREFIX}
+      AWS_REDIS_HOST: ${AWS_REDIS_HOST}
+      AWS_REDIS_PORT: ${AWS_REDIS_PORT}
+
+      APP_DEEPLINK_URL: ${APP_DEEPLINK_URL}
+
+      EMAIL_SUPORTE_CORPORATIVO: ${EMAIL_SUPORTE_CORPORATIVO}
+
+    ports:
+      - '${HOST_PORT}:${GUEST_PORT}'
+    networks:
+      - mymobiconf-dev-network
+
+  redis:
+    image: redis:alpine
+    container_name: mmc-redis
+    restart: always
+    ports:
+      - '${AWS_REDIS_PORT}:${AWS_REDIS_PORT}'
+    volumes:
+      - mmc-redis-data:/data
+    networks:
+      - mymobiconf-dev-network
+
+networks:
+  mymobiconf-dev-network:
+    external: true
+
+volumes:
+  mmc-redis-data:

@@ -1,0 +1,23 @@
+{
+  "GALERIA": {
+    "IMAGEM_OBRIGATORIA": "A imagem convertida é obrigatória.",
+    "EVENTO_NAO_ENCONTRADO": "Evento não encontrado.",
+    "CRIADA_SUCESSO": "Imagem criada com sucesso",
+    "NAO_ENCONTRADA": "Imagem não encontrada.",
+    "SEM_PERMISSAO_REMOVER": "Você não tem permissão para remover esta imagem.",
+    "REMOVIDA_SUCESSO": "Imagem removida com sucesso.",
+    "STATUS_NAO_ENCONTRADO": "Status {status} não encontrado.",
+    "ERRO_BUSCAR_IMAGENS": "Erro ao buscar imagens do evento",
+    "NAO_DISPONIVEL_LIKE": "Imagem não disponível para like.",
+    "NAO_DISPONIVEL_DENUNCIA": "Imagem não disponível para denúncia."
+  },
+  "IA": {
+    "LISTA_COMENTARIOS_VAZIA": "Lista de comentários vazia",
+    "PERGUNTA_E_RESPOSTAS_OBRIGATORIAS": "A pergunta e a lista de respostas são obrigatórias e não podem ser vazias"
+  },
+  "GAMIFICACAO": {
+    "CONFIG_NAO_ENCONTRADA": "Configuração de gamificação não encontrada para o evento.",
+    "MISSOES_JA_ATRIBUIDAS": "Missões já foram atribuídas.",
+    "PARTICIPANTE_JA_CONCLUIU": "Participante já concluiu as missões"
+  }
+}

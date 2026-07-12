@@ -1,0 +1,123 @@
+{
+  "ESTATISTICAS": {
+    "EVENTO_NAO_ENCONTRADO": "Evento no encontrado",
+    "PARTICIPANTE_NAO_ENCONTRADO": "Participante no encontrado"
+  },
+  "AUTH": {
+    "CREDENCIAIS_INVALIDAS": "Usuario o contraseña inválidos",
+    "REFRESH_TOKEN_INVALIDO": "Token de actualización inválido",
+    "FACA_LOGIN_NOVAMENTE": "Por favor inicie sesión nuevamente",
+    "UNAUTHORIZED": "Autenticación requerida",
+    "PARTICIPANTE_JA_CADASTRADO": "Participante ya registrado",
+    "PARTICIPANTE_NAO_ENCONTRADO": "Participante no encontrado",
+    "SENHA_INCORRETA": "Contraseña incorrecta",
+    "CONTA_EXCLUIDA_SUCESSO": "Participante eliminado con éxito",
+    "PARTICIPANTE_NAO_CADASTRADO": "Participante no registrado",
+    "EMAIL_RECUPERACAO_ASSUNTO": "Recuperación de Contraseña - myMobiConf",
+    "TOKEN_ENVIADO_SUCESSO": "Token enviado con éxito",
+    "TOKEN_INCORRETO": "Token incorrecto",
+    "SENHA_MODIFICADA_SUCESSO": "Contraseña cambiada con éxito",
+    "EMAIL_RECUPERACAO_TITULO": "Recuperación de Contraseña",
+    "EMAIL_RECUPERACAO_OLA": "¡Hola, {nome}!",
+    "EMAIL_RECUPERACAO_CORPO": "Recibimos una solicitud para restablecer la contraseña de su cuenta en myMobiConf. Utilice el código de verificación a continuación para crear una nueva contraseña:",
+    "EMAIL_RECUPERACAO_VALIDADE": "Este código es válido por 15 minutos.",
+    "EMAIL_RECUPERACAO_SEGURANCA": "Por razones de seguridad, nunca comparta este código com nadie.",
+    "EMAIL_RECUPERACAO_NAO_SOLICITOU": "Si no solicitó este restablecimiento, simplemente ignore este correo electrónico. No se realizarão cambios en su cuenta.",
+    "EMAIL_RECUPERACAO_DIREITOS": "Todos los derechos reservados.",
+    "EMAIL_RECUPERACAO_AUTOMATICO": "Este es um correo electrónico automático. Por favor, no responda.",
+    "CODIGO_VERIFICACAO": "Código de verificación",
+    "UNAUTHORIZED_CHECKIN": "Debe iniciar sesión para realizar el check-in."
+  },
+  "COMENTARIOS": {
+    "ATIVIDADE_NAO_ENCONTRADA": "Actividad no encontrada",
+    "CRIADO_SUCESSO": "¡Comentario creado con éxito!",
+    "NAO_EXISTE": "El comentario no existe",
+    "LIKE_REMOVIDO": "¡Me gusta eliminado!",
+    "LIKE_ADICIONADO": "¡Me gusta añadido!",
+    "PAGINA_INVALIDA": "El número de página debe ser mayor que 0",
+    "LIMITE_INVALIDO": "El límite de elementos por página debe estar entre 1 y 100",
+    "EVENTO_NAO_ENCONTRADO": "Evento no encontrado",
+    "NAO_ENCONTRADO": "¡Comentario no encontrado!",
+    "EDITADO_SUCESSO": "¡Comentario editado con éxito!",
+    "EXCLUIDO_SUCESSO": "¡Comentario eliminado con éxito!"
+  },
+  "DUVIDA": {
+    "ATIVIDADE_NAO_ENCONTRADA": "Actividad no encontrada",
+    "EVENTO_NAO_ENCONTRADO": "Evento no encontrado",
+    "LIKE_REMOVIDO": "¡Me gusta eliminado con éxito!",
+    "LIKE_ADICIONADO": "¡Me gusta añadido con éxito!",
+    "NAO_EXISTE_OU_PERTENCE": "Esta pregunta no existe o no pertenece a este usuario",
+    "REMOVIDA_SUCESSO": "¡Pregunta eliminada con éxito!"
+  },
+  "CONEXOES": {
+    "PARTICIPANTE_NAO_EXISTE": "El participante no existe",
+    "PROPRIO_EMAIL": "Has introducido tu propio correo electrónico",
+    "JA_EH_CONTATO": "El participante ya es tu contacto",
+    "JA_ENVIOU_SOLICITACAO": "Ya has enviado una solicitud",
+    "SOLICITACAO_ENVIADA_SUCESSO": "Solicitud enviada con éxito",
+    "SOLICITACAO_ACEITA": "Solicitud aceptada",
+    "SOLICITACAO_OU_STATUS_INVALIDO": "Solicitud o estado inválido",
+    "SOLICITACAO_ATUALIZADA": "Solicitud actualizada"
+  },
+  "EVENTO": {
+    "NAO_ENCONTRADO": "¡Evento no encontrado!",
+    "NAO_EXISTE": "El evento no existe",
+    "PARTICIPANTE_NAO_INSCRITO": "Añade el evento para realizar el check-in",
+    "JA_INSCRITO": "Este participante ya está inscrito",
+    "INSCRICAO_SUCESSO": "Inscripción en el evento exitosa",
+    "INSCRICAO_NAO_ENCONTRADA": "Inscripción no encontrada",
+    "DESINSCRICAO_SUCESSO": "Desincripción exitosa",
+    "CODIGO_INCORRETO": "Código de acceso incorrecto"
+  },
+  "GAMIFICACAO": {
+    "EVENTO_NAO_EXISTE": "¡¡Este evento no existe!!",
+    "SEM_MISSOES": "¡¡Este participante no tiene misiones en este evento!!"
+  },
+  "PARTICIPANTE": {
+    "AVATAR_ATUALIZADO": "Avatar actualizado con éxito.",
+    "AVATAR_REMOVIDO": "Avatar eliminado con éxito.",
+    "SEM_AVATAR": "No hay avatar registrado para este participante.",
+    "CATEGORIA_NAO_ENCONTRADA": "Categoría no encontrada",
+    "PERFIL_ATUALIZADO": "Perfil actualizado con éxito",
+    "PERFIL_COMPLETO_ATUALIZADO": "Perfil completo actualizado",
+    "TOKEN_CADASTRADO": "Token registrado con éxito",
+    "TOKEN_JA_ATUALIZADO": "El token ya está actualizado.",
+    "TOKEN_ATUALIZADO": "Token actualizado con éxito",
+    "NAO_APLICAVEL": "No aplicable u Otro"
+  },
+  "QUESTIONARIO": {
+    "PERGUNTAS_DUPLICADAS": "Preguntas duplicadas en la carga",
+    "NAO_ENCONTRADO": "Cuestionario no encontrado",
+    "PERGUNTAS_NAO_ENCONTRADAS": "No se encontraron una o más preguntas",
+    "JA_RESPONDIDO": "El cuestionario ya ha sido respondido",
+    "RESPOSTAS_ENVIADAS": "Respuestas enviadas con éxito"
+  },
+  "REACOES": {
+    "ATIVIDADE_NAO_ENCONTRADA": "Actividad no encontrada",
+    "REACAO_NAO_ENCONTRADA": "Reacción no encontrada",
+    "AVALIACAO_CRIADA": "¡Evaluación creada con éxito!"
+  },
+  "ATIVIDADE": {
+    "NAO_ENCONTRADA": "Actividad no encontrada",
+    "LUGAR_NAO_ENCONTRADO": "Lugar no encontrado",
+    "QR_NAO_ENCONTRADO": "Código QR no encontrado",
+    "QR_INVALIDO": "Código QR inválido",
+    "INDISPONIVEL_CHECKIN": "La actividad no está disponible para check-in",
+    "PRESENCA_JA_CONFIRMADA": "Asistencia ya confirmada",
+    "PRESENCA_CONFIRMADA": "Asistencia confirmada con éxito",
+    "NENHUMA_NA_SALA": "Ninguna actividad en curso en esta sala en este momento",
+    "NENHUMA_DISPONIVEL_CHECKIN": "No hay ninguna actividad disponible para check-in en este momento",
+    "CHECKIN_SUCESSO_NOME": "Realizaste el check-in en {nome}",
+    "NAO_EXISTE": "La actividad no existe",
+    "JA_INSCRITO": "Este participante ya está inscrito",
+    "INSCRICAO_SUCESSO": "Inscripción en la actividad exitosa",
+    "INSCRICAO_NAO_ENCONTRADA": "Inscripción no encontrada",
+    "DESINSCRICAO_SUCESSO": "Desincripción exitosa"
+  },
+  "ESTANDE": {
+    "QR_NAO_ENCONTRADO": "Código QR no encontrado",
+    "FORA_DO_HORARIO": "El stand no está abierto en este momento",
+    "PRESENCA_JA_CONFIRMADA": "Ya realizaste el check-in en este stand",
+    "CHECKIN_SUCESSO_NOME": "Realizaste el check-in en {nome}"
+  }
+}

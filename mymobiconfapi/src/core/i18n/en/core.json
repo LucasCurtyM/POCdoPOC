@@ -1,0 +1,23 @@
+{
+  "GALERIA": {
+    "IMAGEM_OBRIGATORIA": "The converted image is required.",
+    "EVENTO_NAO_ENCONTRADO": "Event not found.",
+    "CRIADA_SUCESSO": "Image created successfully",
+    "NAO_ENCONTRADA": "Image not found.",
+    "SEM_PERMISSAO_REMOVER": "You do not have permission to remove this image.",
+    "REMOVIDA_SUCESSO": "Image removed successfully.",
+    "STATUS_NAO_ENCONTRADO": "Status {status} not found.",
+    "ERRO_BUSCAR_IMAGENS": "Error fetching event images",
+    "NAO_DISPONIVEL_LIKE": "Image not available for like.",
+    "NAO_DISPONIVEL_DENUNCIA": "Image not available for report."
+  },
+  "IA": {
+    "LISTA_COMENTARIOS_VAZIA": "Comments list is empty",
+    "PERGUNTA_E_RESPOSTAS_OBRIGATORIAS": "Question and answers list are required and cannot be empty"
+  },
+  "GAMIFICACAO": {
+    "CONFIG_NAO_ENCONTRADA": "Gamification configuration not found for the event.",
+    "MISSOES_JA_ATRIBUIDAS": "Missions have already been assigned.",
+    "PARTICIPANTE_JA_CONCLUIU": "Participant has already completed the missions"
+  }
+}

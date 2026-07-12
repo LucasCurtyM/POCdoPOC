@@ -1,0 +1,16 @@
+export enum ParticipanteAcaoCategoriaEnum {
+  ResponderQuestionario = 'responder_questionario',
+  ComentarAtividade = 'comentar_atividade',
+  ComentarEvento = 'comentar_evento',
+  RemoverComentarioEvento = 'remover_comentario_evento',
+  ReagirAtividade = 'reagir_atividade',
+  AdicionarAAgenda = 'adicionar_a_agenda',
+  RemoverDaAgenda = 'remover_da_agenda',
+  CheckinAtividade = 'checkin',
+  CheckinEstande = 'checkin_estande',
+  LikeComentario = 'like_comentario',
+  DislikeComentario = 'dislike_comentario',
+  PreencherPerfil = 'preencher_perfil',
+  PerguntarAtividade = 'perguntar_atividade',
+  RemoverPerguntaAtividade = 'remover_pergunta_atividade',
+}

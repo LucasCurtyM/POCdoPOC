@@ -1,0 +1,43 @@
+version: 0.2
+
+phases:
+  pre_build:
+    commands:
+      - echo Logging in to Amazon ECR...
+      - aws --version
+      ####
+      - aws ecr get-login-password --region us-east-2 | docker login --username AWS --password-stdin 835602381816.dkr.ecr.us-east-2.amazonaws.com
+      - export REPOSITORY_URI=835602381816.dkr.ecr.us-east-2.amazonaws.com/mymobiconf-backend
+      - export IMAGE_TAG=${COMMIT_HASH:=latest}
+      # - export GITHUB_TOKEN=
+      - export dockerhub_username=igcp2023
+      - export dockerhub_password='Tec@20232023'
+      ####
+  build:
+    commands:
+      - echo Build started on `date`
+      ####
+      # - git config --global url."https://$GITHUB_TOKEN:@github.com/".insteadOf "https://github.com/"
+      - docker login -u $dockerhub_username -p $dockerhub_password
+      ####
+      - echo Building the Docker image...
+      ####
+      # - git submodule update --init --recursive
+      # - git submodule update --remote --merge
+      # - cd mdcobra-api 
+      - docker build -t $REPOSITORY_URI:latest .
+      - docker tag $REPOSITORY_URI:latest $REPOSITORY_URI:$IMAGE_TAG
+      ####
+      # - echo $(pwd) && ls -lha
+      # - chmod +x build.sh && ./build.sh && uname -m
+  post_build:
+    commands:
+      - echo Build completed on `date`
+      - echo Pushing the Docker images...
+      - docker push $REPOSITORY_URI:latest
+      - echo Writing image definitions file...
+      - printf '[{"name":"mymobiconf-backend","imageUri":"%s"}]' $REPOSITORY_URI:latest > imagedefinitions.json
+      - cat imagedefinitions.json
+artifacts:
+  files: imagedefinitions.json
+  # mdcobra-api/imagedefinitions.json

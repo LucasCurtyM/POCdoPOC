@@ -1,0 +1,9 @@
+google-generativeai
+beautifulsoup4
+lxml
+pandas
+openpyxl
+tabulate
+python-dotenv
+requests
+PyMuPDF
